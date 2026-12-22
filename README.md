@@ -17,16 +17,16 @@ Building distributed backends, multi-tenant cloud infrastructure, observability 
 
 ### Highlights
 
-- **[Exec Labs](https://execlabs.tech/)** — Building parallel 3D simulation environments for training and evaluating AI agents. Also open-sourced **[Exec Desktop](https://execlabs.tech/desktop)** ([GitHub](https://github.com/exec-labs-hq/exec-desktop)), a local-first, voice-first multi-agent workspace.
-- **Ema Unlimited** *(Software Engineer)* — Distributed HTTP/RPC tracing and logging with SigNoz, multi-tenant audit infrastructure on Kubernetes and Terraform, enterprise connectors, and agent execution across SaaS and air-gapped deployments.
-- **Previously** — Applied AI Engineer at **Tune AI** *(acqui-hired by Ema)* working on E2B sandboxes, streamed tool dispatch, and embedding-free RAG · Founder & CTO at **AgentStack** *(FastAPI/DAG workflow platform, 1,000+ beta sign-ups)*.
+- **[Exec Labs](https://execlabs.tech/)**: Building parallel 3D simulation environments for training and evaluating AI agents. Also open-sourced **[Exec Desktop](https://execlabs.tech/desktop)** ([GitHub](https://github.com/exec-labs-hq/exec-desktop)), a local-first, voice-first multi-agent workspace.
+- **Ema Unlimited** *(Software Engineer)*: Distributed HTTP/RPC tracing and logging with SigNoz, multi-tenant audit infrastructure on Kubernetes and Terraform, enterprise connectors, and agent execution across SaaS and air-gapped deployments.
+- **Previously**: Applied AI Engineer at **Tune AI** *(acqui-hired by Ema)* working on E2B sandboxes, streamed tool dispatch, and embedding-free RAG · Founder & CTO at **AgentStack** *(FastAPI/DAG workflow platform, 1,000+ beta sign-ups)*.
 
 ### Stack
 
 | Area | Focus & Technologies |
 | :--- | :--- |
 | **Languages** | `Go` `Python` `TypeScript` `Rust` `SQL` |
-| **AI & Post-Training** | `LLM Fine-Tuning` `Post-Training` `RL Environments` `Inference` `Data & Eval Benchmarks` `PyTorch` `Hugging Face` |
+| **AI & Post-Training** | `LLM Fine-Tuning` `Post-Training` `RL Environments` `Inference` `Data & Eval Benchmarks` |
 | **Agentic Systems** | `Agent Harnesses` `Context Engineering` `MCP` `Tool Dispatch` `RAG` |
 | **Cloud & Backend** | `GCP` `Azure` `Kubernetes` `Terraform` `FastAPI` `Node.js` `React / Next.js` |
 | **Observability & Data** | `SigNoz` `Distributed Tracing` `PostgreSQL` `MongoDB` `MySQL` |
