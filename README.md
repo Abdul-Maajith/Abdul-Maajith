@@ -6,6 +6,7 @@
 Bengaluru, India
 
 [![Exec Labs](https://img.shields.io/badge/Exec_Labs-execlabs.tech-161b22?style=flat-square&logo=github&logoColor=white)](https://execlabs.tech/)
+[![X](https://img.shields.io/badge/X-@AMaajith0703-161b22?style=flat-square&logo=x&logoColor=white)](https://x.com/AMaajith0703)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdul_Maajith-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-maajith-3190bb1b9/)
 [![Email](https://img.shields.io/badge/Email-abdulmaajith0703%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white)](mailto:abdulmaajith0703@gmail.com)
 
