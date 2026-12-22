@@ -23,11 +23,12 @@ Building distributed backends, multi-tenant cloud infrastructure, observability 
 
 ### Stack
 
-| Area | Technologies |
+| Area | Focus & Technologies |
 | :--- | :--- |
 | **Languages** | `Go` `Python` `TypeScript` `Rust` `SQL` |
-| **Cloud & Infra** | `GCP` `Azure` `Kubernetes` `Terraform` |
-| **Backend & AI** | `FastAPI` `Node.js` `React / Next.js` `PyTorch` `MCP` `Agent Harnesses` |
+| **AI & Post-Training** | `LLM Fine-Tuning` `Post-Training` `RL Environments` `Inference` `Data & Eval Benchmarks` `PyTorch` `Hugging Face` |
+| **Agentic Systems** | `Agent Harnesses` `Context Engineering` `MCP` `Tool Dispatch` `RAG` |
+| **Cloud & Backend** | `GCP` `Azure` `Kubernetes` `Terraform` `FastAPI` `Node.js` `React / Next.js` |
 | **Observability & Data** | `SigNoz` `Distributed Tracing` `PostgreSQL` `MongoDB` `MySQL` |
 
 ### Activity
