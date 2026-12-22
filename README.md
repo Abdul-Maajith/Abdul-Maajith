@@ -5,7 +5,7 @@
 **Software Engineer · Cloud Infrastructure · AI Platforms**  
 Bengaluru, India
 
-[![Exec](https://img.shields.io/badge/Exec-execlabs.tech-161b22?style=flat-square&logo=github&logoColor=white)](https://execlabs.tech/desktop)
+[![Exec Labs](https://img.shields.io/badge/Exec_Labs-execlabs.tech-161b22?style=flat-square&logo=github&logoColor=white)](https://execlabs.tech/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdul_Maajith-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-maajith-3190bb1b9/)
 [![Email](https://img.shields.io/badge/Email-abdulmaajith0703%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white)](mailto:abdulmaajith0703@gmail.com)
 
@@ -13,11 +13,11 @@ Bengaluru, India
 
 ---
 
-Building distributed backends, multi-tenant cloud infrastructure, observability pipelines, and AI execution systems at **Ema Unlimited**. Currently exploring local-first, voice-native multi-agent workflows with **[Exec](https://github.com/exec-labs-hq/exec)**.
+Building distributed backends, multi-tenant cloud infrastructure, observability pipelines, and AI execution systems at **Ema Unlimited**. Currently exploring **[Exec Labs](https://execlabs.tech/)**.
 
 ### Highlights
 
-- **[Exec](https://github.com/exec-labs-hq/exec)** — Local-first, voice-native multi-agent IDE built with Rust/Tauri, TypeScript/React, Node.js, Yjs, CanvasKit, and MCP. Unifies 12+ coding-agent adapters, isolated Git worktrees, and a real-time Rust voice loop.
+- **[Exec Labs](https://execlabs.tech/)** — Building parallel 3D simulation environments for training and evaluating AI agents. Also open-sourced **[Exec Desktop](https://execlabs.tech/desktop)** ([GitHub](https://github.com/exec-labs-hq/exec-desktop)), a local-first, voice-first multi-agent workspace.
 - **Ema Unlimited** *(Software Engineer)* — Distributed HTTP/RPC tracing and logging with SigNoz, multi-tenant audit infrastructure on Kubernetes and Terraform, enterprise connectors, and agent execution across SaaS and air-gapped deployments.
 - **Previously** — Applied AI Engineer at **Tune AI** *(acqui-hired by Ema)* working on E2B sandboxes, streamed tool dispatch, and embedding-free RAG · Founder & CTO at **AgentStack** *(FastAPI/DAG workflow platform, 1,000+ beta sign-ups)*.
 
